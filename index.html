@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#181510"><meta name="description" content="A celebration of love. Join us for the wedding of Shiyas and Hiba."><meta property="og:type" content="website"><meta property="og:title" content="Wedding Invitation"><meta property="og:description" content="With joy in our hearts, we invite you to celebrate our wedding. 17 January 2027."><meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&amp;fit=crop&amp;w=1200&amp;q=82"><meta name="twitter:card" content="summary_large_image"><title>Wedding Invitation</title><link rel="stylesheet" href="style.css"><link rel="preconnect" href="https://images.unsplash.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<main>
+<section class="cover" id="home" aria-label="Wedding invitation cover">
+ <div class="cover-image" id="coverImage"></div><div class="cover-shade"></div>
+ <div class="cover-top"><span class="monogram">S . H &amp; S . S</span><span class="cover-caption">A day to remember</span></div>
+ <div class="cover-center"><span class="eyebrow reveal">TO OUR DEAREST FAMILY & FRIENDS</span><div class="cover-rule reveal"><span></span>•<span></span></div><h1 class="cover-title reveal">A celebration<br><em>of love</em></h1>
+ <a class="open-btn reveal" id="openInvite" href="#invitation" aria-label="Open the wedding invitation"><span>Open Invitation</span></a></div>
+ <div class="cover-bottom"><span>MADE WITH LOVE</span><span>SCROLL TO EXPLORE ↓</span></div>
+</section>
+<div id="invitation" class="invitation">
+ <header class="nav"><a href="#home" class="nav-mark">S . H &amp; S . S</a><button id="musicButton" class="music-button" aria-label="Play background music"><span class="sound-bars"><i></i><i></i><i></i><i></i></span><span id="musicLabel">SOUND ON</span></button></header>
+<section class="intro section-pad"><span class="eyebrow">TOGETHER WITH OUR FAMILIES</span><div class="couples-row"><div class="couple-pair"><button class="couple-card" id="coupleCard1" type="button" aria-pressed="false" aria-label="Flip Shiyas and Hiba's name card to see their photo"><span class="couple-card-inner"><span class="couple-card-face couple-card-front"><span class="couple-names"><span id="brideName">Bride Name</span><i>&amp;</i><span id="groomName">Groom Name</span></span><p class="family-details">D/O MR. BISHRE &amp; MRS. ASMABI AVUNHIKKAD HOUSE, MARAYAMANGALAM PO, PALAKKAD</p><small>TAP TO TURN</small></span><span class="couple-card-face couple-card-back"><img src="couple-shiyas-hiba.jpg" alt="Illustration for Shiyas and Hiba"><small>SHIYAS &amp; HIBA</small></span></span></button></div><div class="couple-pair"><button class="couple-card" id="coupleCard2" type="button" aria-pressed="false" aria-label="Flip Shinas and Shafeefa's name card to see their photo"><span class="couple-card-inner"><span class="couple-card-face couple-card-front"><span class="couple-names"><span id="secondBrideName">Shinas</span><i>&amp;</i><span id="secondGroomName">Shafeefa</span></span><p class="family-details">D/O MR. MOHAMMED SHAREEF &amp; MRS. RAZIYA CHEERANGAN HOUSE, INDIANOOR PO, K OTTAKKAL</p><small>TAP TO TURN</small></span><span class="couple-card-face couple-card-back"><img src="couple-shinas-shafeefa.jpg" alt="Illustration for Shinas and Shafeefa"><small>SHINAS &amp; SHAFEEFA</small></span></span></button></div></div><div class="gold-line"></div><p class="invite-copy">With hearts full of joy and gratitude,<br>we invite you to join us as we begin<br>our forever together.</p><a href="#date" class="scroll-cue"><span class="scroll-dot"></span>SCROLL TO DISCOVER</a></section>
+ <section class="date-section section-pad" id="date"><span class="eyebrow">A LITTLE SOMETHING TO UNCOVER</span><h2>Our day, <em>revealed</em></h2><p class="scratch-hint">Scratch the card to reveal OUR wedding date</p><div class="scratch-wrap"><div class="scratch-under"><span class="eyebrow">SAVE THE DATE</span><strong id="revealDate"></strong><span id="revealTime"></span><small>WE CAN'T WAIT TO CELEBRATE WITH YOU</small></div><canvas id="scratchCanvas" aria-label="Scratch this card to reveal the wedding date"></canvas><div class="scratch-progress" role="progressbar" aria-label="Scratch progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="scratchProgressFill"></span></div><span class="scratch-over-label" id="scratchLabel">✳ &nbsp; SCRATCH TO REVEAL &nbsp; ✳</span></div><div id="petals" class="petals" aria-hidden="true"></div>
+ <div class="countdown"><span class="eyebrow">COUNTDOWN TO THE WEDDING</span><div class="count-grid"><div><strong id="days">00</strong><span>DAYS</span></div><i>:</i><div><strong id="hours">00</strong><span>HOURS</span></div><i>:</i><div><strong id="minutes">00</strong><span>MINUTES</span></div><i>:</i><div><strong id="seconds">00</strong><span>SECONDS</span></div></div></div></section>
+ <section class="calendar-section section-pad" id="calendar"><span class="eyebrow">A DAY TO REMEMBER</span><h2><span id="calendarMonth">January</span> <em id="calendarYear">2027</em></h2><p class="calendar-intro">The day our forever begins.</p><div class="calendar-card"><div class="calendar-grid" id="calendarGrid" role="grid" aria-label="Wedding month calendar"></div></div><div class="event-times calendar-event-times"><div><span>NIKAH</span><strong>10:00 AM</strong></div><div><span>RECEPTION</span><strong>11 AM TO 2 PM</strong></div></div><p class="calendar-caption">Our wedding day <span id="calendarDateLabel">17 January 2027</span></p></section> <section class="venue-section section-pad" id="venue"><span class="eyebrow">WE'LL SAVE YOU A SEAT</span><h2>Meet us <em>there</em></h2><div class="venue-card"><div class="venue-flourish" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></div><span class="eyebrow">THE CELEBRATION</span><h3 id="venueName">Venue Name</h3><p id="venueAddress">Wedding venue · Location</p><div class="venue-details"><div class="venue-date-detail"><span>DATE</span><strong id="venueDate"></strong></div><div class="event-times venue-event-times"><div><span>NIKAH</span><strong>10:00 AM</strong></div><div><span>RECEPTION</span><strong>11 AM TO 2 PM</strong></div></div></div><div class="map-preview"><iframe id="mapPreview" title="Map preview of the wedding venue" loading="eager" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div><a class="map-button" id="mapLink" target="_blank" rel="noopener">OPEN IN MAPS <b>↗</b></a></div></section>
+ <footer class="footer"><span class="eyebrow">WITH ALL OUR LOVE</span><div class="footer-names" id="footerNames"></div><div class="footer-address" id="footerAddress"></div><p>We can't wait to celebrate with you.</p><a id="shareButton" class="share-button" href="#">SHARE THE JOY&nbsp; ↗</a><small>MADE FOR OUR FAVOURITE PEOPLE · <span id="footerYear"></span></small></footer>
+</div>
+</main><audio id="bgMusic" loop preload="none"></audio><script src="script.js" defer></script></body></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
